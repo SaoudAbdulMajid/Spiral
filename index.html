@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spiral — Interactive Galaxy Site</title>
+  <meta name="description" content="Spiral — an Instagram‑style interactive website with a cosmic vibe." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="stars"></canvas>
+  <div class="nebula nebula-a"></div>
+  <div class="nebula nebula-b"></div>
+  <header class="nav">
+    <div class="brand">
+      <div class="logo-orb"></div>
+      <span>Spiral</span>
+    </div>
+    <nav class="links">
+      <a href="#features">Features</a>
+      <a href="#reels">Reels</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact" class="btn">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="pill">Full‑on Space Mode</div>
+        <h1>Interactive website with <span class="gradient">Instagram energy</span></h1>
+        <p>Cosmic background, silky animations, reels‑style cards, and a sleek dark UI.</p>
+        <div class="cta-row">
+          <a href="#reels" class="btn primary">Preview Reels</a>
+          <a href="#features" class="btn ghost">Explore Features</a>
+        </div>
+        <div class="specs">
+          <span>Galaxy background</span>
+          <span>Animated stars</span>
+          <span>Scroll‑snap reels</span>
+        </div>
+      </div>
+      <div class="phone-mock">
+        <div class="screen-glow"></div>
+        <div class="screen">
+          <div class="mock-reel"><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+          <div class="mock-reel alt"><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <h2>Beautiful, interactive features</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Starfield ✨</h3>
+          <p>Canvas‑powered stars drift gently across a deep‑space gradient.</p>
+        </div>
+        <div class="card">
+          <h3>Glass UI 🧊</h3>
+          <p>Frosted glass panels with soft glows and cosmic highlights.</p>
+        </div>
+        <div class="card">
+          <h3>Reels Carousel 🎞️</h3>
+          <p>Vertical cards with snap scrolling and micro‑interactions.</p>
+        </div>
+        <div class="card">
+          <h3>Responsive 📱</h3>
+          <p>Looks gorgeous on phones, tablets, and desktops.</p>
+        </div>
+        <div class="card">
+          <h3>Fast ⚡</h3>
+          <p>No frameworks needed — pure static site, instant deploy.</p>
+        </div>
+        <div class="card">
+          <h3>Easy Edit ✍️</h3>
+          <p>Swap text and images by editing a single HTML file.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reels" class="reels">
+      <div class="row">
+        <article class="reel-card active">
+          <div class="overlay"></div>
+          <div class="meta">
+            <div class="avatar"></div>
+            <div>
+              <div class="handle">@spiral</div>
+              <div class="title">Galaxy Drop #1</div>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="icon">❤</button>
+            <button class="icon">💬</button>
+            <button class="icon">⤴</button>
+          </div>
+        </article>
+        <article class="reel-card">
+          <div class="overlay"></div>
+          <div class="meta">
+            <div class="avatar"></div>
+            <div>
+              <div class="handle">@spiral</div>
+              <div class="title">Nebula Trails</div>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="icon">❤</button>
+            <button class="icon">💬</button>
+            <button class="icon">⤴</button>
+          </div>
+        </article>
+        <article class="reel-card">
+          <div class="overlay"></div>
+          <div class="meta">
+            <div class="avatar"></div>
+            <div>
+              <div class="handle">@spiral</div>
+              <div class="title">Starlight Run</div>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="icon">❤</button>
+            <button class="icon">💬</button>
+            <button class="icon">⤴</button>
+          </div>
+        </article>
+        <article class="reel-card">
+          <div class="overlay"></div>
+          <div class="meta">
+            <div class="avatar"></div>
+            <div>
+              <div class="handle">@spiral</div>
+              <div class="title">Aurora Pulse</div>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="icon">❤</button>
+            <button class="icon">💬</button>
+            <button class="icon">⤴</button>
+          </div>
+        </article>
+      </div>
+      <p class="hint">Tip: Swipe/scroll sideways</p>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <h2>Masonry Gallery</h2>
+      <div class="grid">
+        <div class="tile tall"></div>
+        <div class="tile"></div>
+        <div class="tile wide"></div>
+        <div class="tile"></div>
+        <div class="tile tall"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile wide"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="card">
+        <h2>Tell us about your project</h2>
+        <form id="contact-form">
+          <input placeholder="Your name" required />
+          <input type="email" placeholder="Email" required />
+          <textarea rows="4" placeholder="What do you want to build?"></textarea>
+          <button class="btn primary" type="submit">Send</button>
+        </form>
+      </div>
+      <div class="card highlight">
+        <h3>What you’ll get</h3>
+        <ul>
+          <li>Hero + Reels + Gallery</li>
+          <li>Cosmic animations & micro‑interactions</li>
+          <li>Mobile‑first layout</li>
+          <li>Ready for your domain</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Spiral. All rights reserved.</p>
+    <div class="f-links">
+      <a href="#features">Features</a>
+      <a href="#reels">Reels</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
